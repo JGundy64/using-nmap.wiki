@@ -7,13 +7,13 @@ This wiki is **not** maintained by or intended to replace the nmap project docum
 # Table of Contents
 
 1. [What is Nmap?](https://github.com/JGundy64/using-nmap/wiki/What-is-Nmap)
-1. Nmap Syntax
 1. Recommended Knowlege
     1. CIDR notation
     1. TCP / UDP Networking
         1. TCP Flags
         1. UDP operation
     1. Common Firewall Configuration
+1. [Nmap Syntax Basics](https://github.com/JGundy64/using-nmap/wiki/Nmap-Syntax)
 1. Host Discovery
 1. Packet-Based Flags
     1. TCP Options

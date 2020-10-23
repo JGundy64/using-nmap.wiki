@@ -4,3 +4,6 @@
 
 ### In other words
 Nmap is an application that can tell you loads about your network, a remote network, and what systems and services are running on either of them. In the scope of a security testing, this is great information for determining many things; what hosts are up, what services are exposed on a host, **is it vulnerable**, and much more. 
+
+
+##### Quote [Source](https://nmap.org/book/man.html#man-description)

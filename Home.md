@@ -4,8 +4,16 @@ This wiki is **not** maintained by or intended to replace the nmap project docum
 
 ### Official nmap documentation can be found on their website [here.](https://nmap.org/book/man.html#man-description)
 
-# Table of Contents
+# Legal Notice
 
+Please do note that in some states and countries performing scans on networks you do not own or have **EXPLICIT, WRITTEN** permission from is considered **illegal.** Just because in later sections this guide at length shows how to perform scans that are harder to detect,  know that the scans are still visible and are still trackable. 
+
+### Even in states or countries where it is legal, your ISP can and is sometimes compelled legally to ban you. 
+### Do _NOT_ under any circumstances scan machines or networks that are not yours. 
+
+I take no responsibility for the actions of others who may have used this guide. 
+
+# Table of Contents
 1. [What is Nmap?](https://github.com/JGundy64/using-nmap/wiki/What-is-Nmap)
 1. [Recommended Knowledge](https://github.com/JGundy64/using-nmap/wiki/Recommended-Knowledge)
     1. CIDR notation

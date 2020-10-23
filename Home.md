@@ -6,7 +6,7 @@ This wiki is **not** maintained by or intended to replace the nmap project docum
 
 # Table of Contents
 
-1. What is nmap
+1. [What is Nmap?](https://github.com/JGundy64/using-nmap/wiki/What-is-Nmap)
 1. Nmap Syntax
 1. Recommended Knowlege
     1. CIDR notation

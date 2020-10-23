@@ -7,7 +7,7 @@ This wiki is **not** maintained by or intended to replace the nmap project docum
 # Table of Contents
 
 1. [What is Nmap?](https://github.com/JGundy64/using-nmap/wiki/What-is-Nmap)
-1. Recommended Knowlege
+1. [Recommended Knowledge](https://github.com/JGundy64/using-nmap/wiki/Recommended-Knowledge)
     1. CIDR notation
     1. TCP / UDP Networking
         1. TCP Flags

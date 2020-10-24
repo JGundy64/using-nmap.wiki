@@ -4,7 +4,7 @@ This is a section dedicated to explaining network fundamentals and acronyms used
 1. [CIDR Notation](https://github.com/JGundy64/using-nmap/wiki/Recommended-Knowledge#cidr-notation)
 1. [Basic TCP/IP and UDP Networking](https://github.com/JGundy64/using-nmap/wiki/Recommended-Knowledge#tcp--udp-networking)
 1. [Basic Stateful / Stateless Firewall Discussion](https://github.com/JGundy64/using-nmap/wiki/Recommended-Knowledge#common-firewall-types-and-operation)
-1. Port States
+1. [Port States](https://github.com/JGundy64/using-nmap/wiki/Recommended-Knowledge#port-states-supported-by-nmap)
 
 ## CIDR Notation
 CIDR stands for Classless Inter-Domain Routing and was introduced by the [IETF](https://www.ietf.org/) in 1993 ([Original RFC](https://tools.ietf.org/html/rfc1518)) to replace classful networking on the internet. All modern IP addresses consist of two things; the host address (the address of the computer or endpoint) and the network address (or subnet). These two items tell a router or switch where a packet of information needs to go on a network or two another network. <br> <br>

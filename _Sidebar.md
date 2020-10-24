@@ -1,2 +1,2 @@
 # Contributors:
-1. rjhobbs (via Discord)
+1. RJHobbs (via Discord)

@@ -83,7 +83,7 @@ Subnet Mask   | CIDR Value
 ## TCP / UDP Networking
 TCP and UDP are two ways of accomplishing the same goal; transmission of data.<br> <br>
 
-The Main difference between TCP and UDP as network protocols is the fact that TCP guarantees data transmission through various means, whereas UDP simply throws the information towards a computer and hopes that it is received and processed. <br> <br>
+The main difference between TCP and UDP network protocols is that TCP guarantees data transmission, whereas UDP does not guarantee data transmission.  Simply put: TCP cares if your data is received, UDP doesn't. <br> <br>
 
 ### TCP Operation
 One of the big advantages that TCP gives over UDP are the guarantee that all information is transmitted and is not altered in transmission. This is accomplished with checksums and sequence numbers embedded into every packet's header. <br> <br>

@@ -20,7 +20,7 @@ I take no responsibility for the actions of others who may have used this guide.
     1. [TCP / UDP Networking](https://github.com/JGundy64/using-nmap/wiki/Recommended-Knowledge#tcp--udp-networking)
         1. [TCP Operation](https://github.com/JGundy64/using-nmap/wiki/Recommended-Knowledge#tcp-operation)
         1. [UDP Operation](https://github.com/JGundy64/using-nmap/wiki/Recommended-Knowledge#udp-operation)
-    1. [Common Firewall Type](https://github.com/JGundy64/using-nmap/wiki/Recommended-Knowledge#common-firewall-types-and-operation)
+    1. [Common Firewall Types](https://github.com/JGundy64/using-nmap/wiki/Recommended-Knowledge#common-firewall-types-and-operation)
 1. [Nmap Syntax Basics](https://github.com/JGundy64/using-nmap/wiki/Nmap-Syntax)
 1. Host Discovery
 1. Packet-Based Flags

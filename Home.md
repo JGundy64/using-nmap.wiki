@@ -19,6 +19,8 @@ I take no responsibility for the actions of others who may have used this guide.
 1. [What is Nmap?](https://github.com/JGundy64/using-nmap/wiki/What-is-Nmap)
 1. [Recommended Knowledge](https://github.com/JGundy64/using-nmap/wiki/Recommended-Knowledge)
     1. [CIDR notation](https://github.com/JGundy64/using-nmap/wiki/Recommended-Knowledge#cidr-notation)
+        1. [Converting to CIDR](https://github.com/JGundy64/using-nmap/wiki/Recommended-Knowledge#if-given-a-raw-subnet-value)
+        1. [Converting from CIDR]()
     1. [TCP / UDP Networking](https://github.com/JGundy64/using-nmap/wiki/Recommended-Knowledge#tcp--udp-networking)
         1. [TCP Operation](https://github.com/JGundy64/using-nmap/wiki/Recommended-Knowledge#tcp-operation)
         1. [UDP Operation](https://github.com/JGundy64/using-nmap/wiki/Recommended-Knowledge#udp-operation)

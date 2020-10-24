@@ -129,3 +129,15 @@ They key benefits of using stateless firewalls are that they take very little re
 Common examples of stateless firewalls are:
 1. UFW / iptables
 1. Cisco Meraki
+
+## Port States Supported by Nmap
+According to the nmap website, nmap supports 6 different port states. <br> <br>
+
+The states nmap recognizes are: 
+1. Open
+1. Closed
+3. Filtered
+4. Unfiltered
+5. Open|Filtered
+6. Closed|Filtered
+They are described in great detail in the Official documentation and I would be basically copying them by writing it here, so please follow [this link](https://nmap.org/book/man-port-scanning-basics.html) if you have doubts of what those terms mean. 

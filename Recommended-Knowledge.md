@@ -81,7 +81,7 @@ Subnet Mask   | CIDR Value
 255.255.0.0   | /16 
 255.255.255.0 | /24 
 ## TCP / UDP Networking
-TCP and UDP are two ways of accomplishing the same goal: transmission of data.<br> <br>
+TCP and UDP are two ways of accomplishing the same goal; transmission of data.<br> <br>
 
 The Main difference between TCP and UDP as network protocols is the fact that TCP guarantees data transmission through various means, whereas UDP simply throws the information towards a computer and hopes that it is received and processed. <br> <br>
 

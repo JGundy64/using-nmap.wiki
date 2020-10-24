@@ -11,7 +11,8 @@ The composition of a CIDR address is the network or host IP and the number of bi
 Now, using a binary table for 8 bits we can find the number of bits turned on in each octet of the address. If starting from a network mask, since 255 is all bits enabled in IPv4 subnet masking for each 255 in your mask simply represent it with an 8 until you have a mask with a value less than 255, then put that value into the binary table. If starting from a CIDR bit notation, simply divide by 8 until a remainder is reached, that remainder represents the number of bits enabled in series from left to right in the tables below.<br> <br> 
 
 Two binary tables with examples have been included below for clarity.
-#### If given a subnet: 
+
+#### If given a raw subnet value: 
 Given: 255.255.248.0 <br> 
 1. Since 255 will always equal 8 bits enabled, we know the subnet to be at least 8 + 8 + x + 0. <br> 
 2. For the third octet, subtract the left most value in the table below until you have no remainder. <br> 
@@ -26,7 +27,7 @@ Bits Enabled    |  1  |  1 | 1  | 1  | 1 | 0 | 0 | 0
 5. Next replace x in the addition problem in step 1.  <br>
 6. The subnet in CIDR is written with a "/" in front, so your subnet is /21!
 
-#### If given CIDR shorthand:
+#### If given CIDR shorthand value:
 Given a subnet of /19: <br>
 1. Divide by 8. <br>
 2. Each division with no remainder is a full octet, we have two, so we know the first two octets of the subnet: 255.255.x.x. <br>
@@ -35,15 +36,41 @@ Given a subnet of /19: <br>
 Powers (base 2) | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0
 --------------- | --- | -- | -- | -- | - | - | - | - 
 Value           | 128 | 64 | 32 | 16 | 8 | 4 | 2 | 1 
-Bits Enabled    |  1  |  1 |  1 |  0 |   |   |   |   
+Bits Enabled    |  1  |  1 |  1 |  0 | 0 | 0 | 0 | 0 
 
 4. Add the number to the next empty octet (from left to right) to get 255.255.224.x <br>
 5. Since no value after the first zero in a subnet can be enabled, do not add any more numbers. <br>
 6. Adding 128 + 64 + 32 + 16 gives us 224
 7. Our /19 subnet mask must be: 255.255.224.0
+<br> <br> 
+### Now that we have figured out how to calculate subnets
+How do we use the subnet information to determine a network address? We do a similar process as mentioned above, but instead of comparing against a binary table, we compare against our subnet first. A step by step walkthrough is provided below: <br>
 
-#### Example Network Address Problem:  
-If a host has the address of 192.168.1.1 and a subnet mask of 255.255.255.0, we know the CIDR network address is 192.168.1.0/24 because all bits in the first 3 octets are turned on and none trailing. 
+#### Example
+Given: **Host** = 10.10.216.120 and **Subnet** = /20
+1. Find which octet the subnet mask ends in (divide the CIDR by 8, rounded up to next whole number, in this case 20 / 8 = 3)
+2. Calculate the number of bits in the last octet of the subnet (As demonstrated above)
+3. Calculate the number of bits enabled in the host address' corresponding octet (octet 3)
+
+Powers (base 2)              |  7  |  6 |  5 |  4 | 3 | 2 | 1 | 0
+---------------------------- | --- | -- | -- | -- | - | - | - | - 
+Value                        | 128 | 64 | 32 | 16 | 8 | 4 | 2 | 1 
+Bits Enabled in Host Address |  1  |  1 |  0 |  1 | 1 | 0 | 0 | 0
+Bits Enabled in Subnet Mask  |  1  |  1 |  1 |  1 | 0 | 0 | 0 | 0
+
+4. To calculate the network address, find all cells where there is both a 1 in the host address AND a 1 in the subnet mask's enabled bits 
+5. Add the corresponding values. 
+6. Place this value in the octet that we are focused on
+7. Ignore all octets after the octet we just performed our math on
+8. Write the new IP address all together and add our original CIDR notation
+9. In this example, our network address is 10.10.208.0/20
+
+### Common Subnets and their CIDR Values:
+Subnet Mask   | CIDR Value
+------------- | ----------
+255.0.0.0     | /8 
+255.255.0.0   | /16 
+255.255.255.0 | /24 
 ## TCP / UDP Networking
 TCP and UDP are two ways of accomplishing the same goal: transmission of data. 
 ### TCP Flags

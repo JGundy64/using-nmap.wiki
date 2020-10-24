@@ -1,4 +1,4 @@
-Through nmap, you can use certain options to manipulate the flags set in a TCP packet or sending **only** UDP datagrams. This can be useful in evading stateless firewalls, or prompting specific reactions from a given system, service, or firewall. 
+Through nmap, you can use certain options to manipulate the flags set in a TCP packet or sending **only** UDP datagrams. These various options can be used to receive different responses depending on the system, service, or firewall type in place as explained below.
 ## TCP Packet Options
 ### NULL Packets (-sN)
 A null packet is simply a TCP packet that has no flags set at all. Different combinations of services, firewalls, and sometimes operating systems produce different responses to these packets. This flag is useful for sometimes bypassing stateless firewalls that may only check if a packet _doesn't have_ a specific flag or set of flags set. As eluded to above, sometimes systems will mistakenly send response packets even if they shouldn't respond to any requests at all. 

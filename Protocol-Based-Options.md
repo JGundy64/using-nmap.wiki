@@ -1,0 +1,1 @@
+Through nmap, you can use certain options to manipulate the flags set in a TCP packet or sending **only** UDP datagrams. This can be useful in evading stateless firewalls, or prompting specific reactions from a given system, service, or firewall. 

@@ -10,7 +10,7 @@ The _nmap reference guide_ (C) 2005–2020 Insecure.Com LLC is licensed using th
 
 Please note that in some states and countries performing scans on networks you do not own or have **EXPLICIT, WRITTEN** permission from is considered **illegal.** While this guide will show how to perform scans that are difficult to detect, do know that these scans are still visible and can still be tracked. 
 
-### Even in states or countries where it is legal, your ISP can and is sometimes compelled legally to ban you. 
+### Even in states or countries where network scans are legal, your ISP can and at at times may be legally compelled to terminate your services. 
 ### Do _NOT_ under any circumstances scan machines or networks that are not yours. 
 
 I take no responsibility for the actions of others who may have used this guide. 

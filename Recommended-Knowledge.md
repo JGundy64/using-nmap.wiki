@@ -1,7 +1,7 @@
 This is a section dedicated to explaining network fundamentals and acronyms used in the wiki. If you are comfortable with the topics listed below, feel free to move onto the [next section of the wiki](https://github.com/JGundy64/using-nmap/wiki/Nmap-Syntax-Basics). 
 
 #### Topics listed below:
-1. CIDR Notation
+1. [CIDR Notation](https://github.com/JGundy64/using-nmap/wiki/Recommended-Knowledge#cidr-notation)
 1. Basic TCP/IP Networking
 1. Basic Stateful / Stateless Firewall Discussion
 1. Port States

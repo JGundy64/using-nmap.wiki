@@ -86,7 +86,7 @@ TCP and UDP are two ways of accomplishing the same goal; transmission of data.<b
 The main difference between TCP and UDP network protocols is that TCP guarantees data transmission, whereas UDP does not guarantee data transmission.  Simply put: TCP cares if your data is received, UDP doesn't. <br> <br>
 
 ### TCP Operation
-One of the big advantages that TCP gives over UDP are the guarantee that all information is transmitted and is not altered in transmission. This is accomplished with checksums and sequence numbers embedded into every packet's header. <br> <br>
+One of the big advantages of TCP over UDP is the guarantee that all information is received and is unaltered during transmission. This is accomplished with checksums and sequence numbers embedded into every packet's header. <br> <br>
 
 In order to start a TCP connection, both ends must perform what's commonly referred to as the TCP 3-way handshake using bits set in certain places, called flags. <br>
 This handshake from a client to a server consists of 3 packets containing certain flags set in the packet in this order:
@@ -104,7 +104,7 @@ Ending a TCP connection is done through the use of the FIN flag and a very simil
 _Closing_ can be performed at any time by _either side,_ but _opening must be done by the client_. <br> <br>
 
 If a TCP connection drops a packet, a rebroadcast request is sent to the host which the packet should have originated from asking the host to send, starting from the dropped packet, in sequence again. <br>
-If a TCP connection closes suddenly and/or a server being connected to is talked with out of sequence, the server will respond with an RST (reset) flag set in a packet, telling the client to restart the conversation over again with the TCP 3-way handshake. 
+If a TCP connection closes suddenly, and/or communication is sent out of sequence, the server will respond with an RST (reset) flag set in a packet, telling the client to restart the conversation over again with the TCP 3-way handshake. 
 
 ### UDP Operation
 The advantage that UDP provides over TCP is speed. A UDP packet is much smaller and faster to process and transmit, but may not make it intact or in order, if at all. <br> <br>

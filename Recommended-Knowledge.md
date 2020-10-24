@@ -19,7 +19,7 @@ When starting with an IPv4 network mask, the decimal value of all bits enabled w
 
 When starting from a CIDR bit notation, divide by 8 until a remainder is reached, that remainder represents the number of bits enabled in series from left to right in the final octet of the subnet mask. You can then calculate the value of these bits using a table similar to the ones below. <br> <br> 
 
-Two completed examples of subnet mask to CIDR and visa-versa have been provided below. 
+Two completed examples of subnet mask to CIDR and vice versa have been provided below. 
 
 #### If given a raw subnet value: 
 Given: 255.255.248.0 <br> 

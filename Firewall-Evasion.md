@@ -9,6 +9,6 @@ Packet fragmentation refers to, in this case, splitting up the nmap's packet hea
 ## IP Decoys or Spoofs (-D [ IP1 ], [ IP2 ], [ ME ], etc... )
 Using the decoy option creates fake scans originating from either fake or legitimate IP addresses against a network. This can be helpful for network stress testing or causing some firewall systems to not ban your real IP for a little while. Using "ME" allows you to set the position in the scan in which your real IP will be used. Doing so at later numbers makes it less likely to be detected or treated as the real scanner. <br> <br>
 
-Sources:<br>
+**Sources:** <br>
 [Timing](https://nmap.org/book/man-performance.html) <br>
 [Fragmentation and Decoys](https://nmap.org/book/man-bypass-firewalls-ids.html)

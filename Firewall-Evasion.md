@@ -1,9 +1,9 @@
 Oftentimes, the methods that nmap uses to scan are blocked by a firewall in various places. This can be by a router's built-in firewall, the remote host's firewall, a dedicated firewall, and anything in between. For this reason, it may be necessary to perform some more invasive methods to evasion than discussed previously to get an accurate scan result. 
 
 ## Timing (-T [ 0-5 ] or --max-rate [ number ])
-One general thing that most firewall and IDPS systems look for when determining what is and is not good traffic is the rate at which data is coming in. Sometimes, nmap's default setting is fast enough to trigger small rate-limiting bans on your scanning system. The "-T" Option is used to tell nmap a relative speed to sent packets at, by default 3. The "--max-rate" option is used to set the exact rate at which nmap will send packets per second to the remote host. Although slowing down the rate at which the scan completes, this can help us avoid banning our network scanner. 
+One general thing that most firewall and IDPS systems look for when determining what is and is not good traffic is the rate at which data is coming in. Sometimes, nmap's default setting is fast enough to trigger small rate-limiting bans on your scanning system. The "-T" Option is used to tell nmap a relative speed to send packets at, by default 3. The "--max-rate" option is used to set the exact rate at which nmap will send packets per second to the remote host. Although slowing down the rate at which the scan completes, this can help us avoid banning our network scanner. 
 
-## Packet Fragementation (-f)
+## Packet Fragmentation (-f)
 Packet fragmentation refers to, in this case, splitting up the nmap's packet header amongst multiple packets instead of one. Since stateful firewalls do sometimes inspect packet headers, this can help in avoiding some firewall bans. 
 
 ## IP Decoys or Spoofs (-D [ IP1 ], [ IP2 ], [ ME ], etc... )

@@ -1,6 +1,6 @@
 Through nmap, you can use certain options to manipulate the flags set in a TCP packet or sending **only** UDP datagrams. This can be useful in evading stateless firewalls, or prompting specific reactions from a given system, service, or firewall. 
 ## TCP Packet Options
-### NULL Packets
+### NULL Packets (-sN)
 A null packet is simply a TCP packet that has no flags set at all. Different combinations of services, firewalls, and sometimes operating systems produce different responses to these packets. This flag is useful for sometimes bypassing stateless firewalls that may only check if a packet _doesn't have_ a specific flag or set of flags set. As eluded to above, sometimes systems will mistakenly send response packets even if they shouldn't respond to any requests at all. 
 ### SYN (-sS)
 A SYN packet is a TCP packet with _only_ the SYN flag set. This simulates the start of a TCP conversation, and will almost always start a TCP conversation with a system that responds to TCP connections. However, some stateless firewalls will filter packets like this originating from outside of their local network. This is the **default** port scanning option.

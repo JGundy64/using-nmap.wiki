@@ -32,7 +32,7 @@ I take no responsibility for the actions of others who may have used this guide.
 1. [Port Specification and Scan Order](https://github.com/JGundy64/using-nmap/wiki/Port-Specification-and-Scan-Order)
 1. [Nmap Scripts and Service Scanning](https://github.com/JGundy64/using-nmap/wiki/Nmap-Scripts-and-Service-Scanning)
 1. [OS Detection](https://github.com/JGundy64/using-nmap/wiki/OS-Detection)
-1. [Output Options]()
+1. [Output Options](https://github.com/JGundy64/using-nmap/wiki/Nmap-Output-Options)
 1. [Firewall Evasion]()
     1. [Spoofing]()
     1. [Timing and Performance]()

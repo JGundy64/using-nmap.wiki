@@ -1,4 +1,3 @@
-# Nmap Syntax Basics
 The syntax for nmap is fairly straight forward:<br>
 ``` nmap [ Scan Type ] [ Options ] { target specification } ```<br>
 ## What is required?

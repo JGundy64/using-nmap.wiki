@@ -16,6 +16,6 @@ The XMAS Scan is a combination of strange flags set in a TCP packet, the FIN, PS
 This method of port scanning can sometimes be used to make the distinction between closed and filtered ports on some firewalls. This method of scanning relies on the fact that some firewalls will return a sliding window value of 1 on filtered ports, but a 0 on closed ports. This can be useful, sometimes, for detecting if your system is simply not able to connect to a port, but some other system might be. This scan uses 
 ## UDP Packet Options
 ### UDP Only (-sU)
-This option causes nmap to **only** check ports using UDP datagrams. Some services, such as DNS queries, only need UDP to operate and indicate a running service on a target system or network. This flag can help evade some certain stateful firewalls as their is no connection established in communication when trying to check for some services. 
+This option causes nmap to **only** check ports using UDP datagrams. Some services, such as DNS queries, only need UDP to operate and indicate a running service on a target system or network. This flag can help evade some certain stateful firewalls as there is no connection established in communication when trying to check for some services. 
 
 #### [Source](https://nmap.org/book/man-port-scanning-techniques.html)

@@ -17,7 +17,7 @@ Now, using a binary table set up for 8 bits, we can find the number of bits turn
 
 When starting with an IPv4 network mask, the decimal value of all bits enabled within one octet is 255. This is represented by an 8 in CIDR notation because all 8 of the bits are enabled. All IPv4 subnets are made up of 4 octets, each separated by a period. <br> <br>
 
-When starting from a CIDR bit notation, simply divide by 8 until a remainder is reached, that remainder represents the number of bits enabled in series from left to right in the final octet of the subnet mask. You can then calculate the value of these bits using a table similar to the ones below. <br> <br> 
+When starting from a CIDR bit notation, divide by 8 until a remainder is reached, that remainder represents the number of bits enabled in series from left to right in the final octet of the subnet mask. You can then calculate the value of these bits using a table similar to the ones below. <br> <br> 
 
 Two completed examples of subnet mask to CIDR and visa-versa have been provided below. 
 

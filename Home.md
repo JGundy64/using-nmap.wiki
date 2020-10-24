@@ -1,10 +1,12 @@
 # Welcome to the wiki!
-
+## Disclaimer
 This wiki is **not** maintained by or intended to replace the nmap project documentation in any way, but is meant to act as a quick or learning reference for those new to cyber security, penetration testing, or nmap in general who might find the help command or man page daunting. 
 
 ### Official nmap documentation can be found on their website [here.](https://nmap.org/book/man.html#man-description)
 
-# Legal Notice
+# Legal Notices
+
+The _nmap reference guide_ (C) 2005–2020 Insecure.Com LLC is licensed using the [Creative Commons Attribution License v3.0](https://creativecommons.org/licenses/by/3.0/) and was originally created by Gordon "Fyodor" Lyon in 1997 and has since then been developed by hundreds of people. David Fifield and Daniel Miller especially for their multi-year contributions. The original guide can be found [here.](https://nmap.org/book/man.html)
 
 Please do note that in some states and countries performing scans on networks you do not own or have **EXPLICIT, WRITTEN** permission from is considered **illegal.** Just because in later sections this guide at length shows how to perform scans that are harder to detect,  know that the scans are still visible and are still trackable. 
 

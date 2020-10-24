@@ -1,6 +1,6 @@
 # Welcome to the wiki!
 ## Disclaimer
-This wiki is **not** maintained by or intended to replace the nmap project documentation.  This _is_ meant to act as a basic learning reference for those new to cyber security, penetration testing, and general nmap usage.  Not to mention less daunting than looking through man pages.
+This wiki **is not** maintained by or intended to replace the nmap project documentation.  This _is_ meant to act as a basic learning reference for those new to cyber security, penetration testing, and general nmap usage.  Not to mention less daunting than looking through man pages.
 
 ### Official nmap documentation can be found on their website [here.](https://nmap.org/book/man.html#man-description)
 

@@ -34,6 +34,6 @@ I take no responsibility for the actions of others who may have used this guide.
 1. [OS Detection](https://github.com/JGundy64/using-nmap/wiki/OS-Detection)
 1. [Output Options](https://github.com/JGundy64/using-nmap/wiki/Nmap-Output-Options)
 1. [Firewall Evasion](https://github.com/JGundy64/using-nmap/wiki/Firewall-Evasion)
-    1. [Timing]()
+    1. [Timing](https://github.com/JGundy64/using-nmap/wiki/Firewall-Evasion#timing--t--0-5--or---max-rate--number-)
     1. [Spoofing]()
 1. [Useful Pre-made commands]()

@@ -1,4 +1,4 @@
-Nmap only has 3 (serious) output methods. 
+Nmap only has 3 (serious) output methods. I **strongly** recommend that, when performing a scan, you _always_ output your results to a file just in case something strange happens. 
 
 ## Normal (-oN [ fiename ])
 The "Normal" output is the same exact output and formatting that is displayed in the terminal window that nmap was ran inside of. This option outputs a raw text file. 

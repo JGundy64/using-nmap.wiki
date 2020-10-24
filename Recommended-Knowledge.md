@@ -127,6 +127,7 @@ Common examples of stateful firewalls are:
 1. pfSense
 1. Sophos XG
 1. Windows Defender Firewall
+1. Watchguard
 
 ### Stateless 
 Stateless firewalls provide the following:

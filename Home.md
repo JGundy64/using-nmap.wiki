@@ -27,7 +27,7 @@ I take no responsibility for the actions of others who may have used this guide.
 1. [Protocol Based Options](https://github.com/JGundy64/using-nmap/wiki/Protocol-Based-Options)
     1. [TCP Options](https://github.com/JGundy64/using-nmap/wiki/Protocol-Based-Options#tcp-packet-options)
     1. [UDP Options](https://github.com/JGundy64/using-nmap/wiki/Protocol-Based-Options#udp-packet-options)
-1. Port Specification and Scan Order
+1. [Port Specification and Scan Order](https://github.com/JGundy64/using-nmap/wiki/Port-Specification-and-Scan-Order)
 1. Nmap Scripting Engine
 1. OS Detection
 1. Output Options

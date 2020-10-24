@@ -9,7 +9,7 @@ This is a section dedicated to explaining network fundamentals and acronyms used
 ## CIDR Notation
 CIDR stands for Classless Inter-Domain Routing and was introduced by the [IETF](https://www.ietf.org/) in 1993 ([Original RFC](https://tools.ietf.org/html/rfc1518)) to replace classful networking on the internet. All modern IP addresses consist of two things: the host address (the address of the computer or endpoint) and the network address (or subnet). These two items tell a router or switch where a packet of information needs to go on a network or two another network. <br> <br>
 
-CIDR notation is designed to make host and network address writing easier write down. For our purposes, a network address is what tells a router or computer what network a given host is on and the host IP is the address of the computer on the network you're attempting to communicate to. <br> <br>
+CIDR notation is designed to make host and network addressing easier write down. For our purposes, a network address is what tells a router or computer what network a given host is on and the host IP is the address of the computer on the network you're attempting to communicate to. <br> <br>
 
 The composition of a CIDR address is the network or host IP and the number of bits enabled in the subnet mask. IPv6 CIDR calculations will not be covered in this wiki at this time, but here is [a resource](https://www.calculator.net/ip-subnet-calculator.html) that can do so for you. In order to find the network address of a computer, you must figure out how many bits are turned on in the subnet mask, and then take those same leading bits (including those not enabled) in the host address and add them together in each octet provided. <br> <br> 
 

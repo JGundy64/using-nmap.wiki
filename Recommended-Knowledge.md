@@ -141,3 +141,5 @@ The states nmap recognizes are:
 6. Closed|Filtered
 
 They are described in great detail in the Official documentation and I would be basically copying them by writing it here, so please follow [this link](https://nmap.org/book/man-port-scanning-basics.html) if you have doubts of what those terms mean. 
+
+#### [Next Page](https://github.com/JGundy64/using-nmap/wiki/Nmap-Syntax-Basics)

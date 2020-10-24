@@ -1,4 +1,4 @@
-# Welcome to the nmap cheet sheet wiki!
+# Welcome to the wiki!
 
 This wiki is **not** maintained by or intended to replace the nmap project documentation in any way, but is meant to act as a quick or learning reference for those new to cyber security, penetration testing, or nmap in general who might find the help command or man page daunting. 
 

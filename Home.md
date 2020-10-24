@@ -17,7 +17,7 @@ I take no responsibility for the actions of others who may have used this guide.
 1. [What is Nmap?](https://github.com/JGundy64/using-nmap/wiki/What-is-Nmap)
 1. [Recommended Knowledge](https://github.com/JGundy64/using-nmap/wiki/Recommended-Knowledge)
     1. [CIDR notation](https://github.com/JGundy64/using-nmap/wiki/Recommended-Knowledge#cidr-notation)
-    1. TCP / UDP Networking
+    1. [TCP / UDP Networking](https://github.com/JGundy64/using-nmap/wiki/Recommended-Knowledge#tcp--udp-networking)
         1. TCP Flags
         1. UDP operation
     1. Common Firewall Configuration

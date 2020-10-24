@@ -10,3 +10,5 @@ In order to ping all hosts and not use an ARP request, use to -sn option. This o
 In order to skip the host discovery step completely and assume all hosts supplied are online, you must use the -Pn flag. This flag is useful if the previous two methods are blocked or getting your system banned, but you know a host is online at a certain address and has at least some service running.
 
 #### [Source](https://nmap.org/book/man-host-discovery.html) 
+
+#### [Next Page](https://github.com/JGundy64/using-nmap/wiki/Protocol-Based-Options)

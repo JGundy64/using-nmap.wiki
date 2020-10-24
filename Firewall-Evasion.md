@@ -12,3 +12,5 @@ Using the decoy option creates fake scans originating from either fake or legiti
 **Sources:** <br>
 [Timing](https://nmap.org/book/man-performance.html) <br>
 [Fragmentation and Decoys](https://nmap.org/book/man-bypass-firewalls-ids.html)
+
+#### [Next Page](https://github.com/JGundy64/using-nmap/wiki/Pre-Made-Commands)

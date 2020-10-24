@@ -8,7 +8,7 @@ This wiki is **not** maintained by or intended to replace the nmap project docum
 
 The _nmap reference guide_ (C) 2005–2020 Insecure.Com LLC is licensed using the [Creative Commons Attribution License v3.0](https://creativecommons.org/licenses/by/3.0/) and was originally created by Gordon "Fyodor" Lyon in 1997 and has since then been developed by hundreds of people. David Fifield and Daniel Miller especially for their multi-year contributions. The original guide can be found [here.](https://nmap.org/book/man.html)
 
-Please do note that in some states and countries performing scans on networks you do not own or have **EXPLICIT, WRITTEN** permission from is considered **illegal.** Just because in later sections this guide at length shows how to perform scans that are harder to detect,  know that the scans are still visible and are still trackable. 
+Please note that in some states and countries performing scans on networks you do not own or have **EXPLICIT, WRITTEN** permission from is considered **illegal.** Just because in later sections this guide at length shows how to perform scans that are harder to detect,  know that the scans are still visible and are still trackable. 
 
 ### Even in states or countries where it is legal, your ISP can and is sometimes compelled legally to ban you. 
 ### Do _NOT_ under any circumstances scan machines or networks that are not yours. 

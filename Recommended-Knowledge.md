@@ -72,8 +72,61 @@ Subnet Mask   | CIDR Value
 255.255.0.0   | /16 
 255.255.255.0 | /24 
 ## TCP / UDP Networking
-TCP and UDP are two ways of accomplishing the same goal: transmission of data. 
-### TCP Flags
-### UDP operation
+TCP and UDP are two ways of accomplishing the same goal: transmission of data.<br> <br>
 
-## Common Firewall Configuration
+The Main difference between TCP and UDP as network protocols is the fact that TCP guarantees data transmission through various means, whereas UDP simply throws the information towards a computer and hopes that it is received and processed. <br> <br>
+
+### TCP Operation
+One of the big advantages that TCP gives over UDP are the guarantee that all information is transmitted and is not altered in transmission. This is accomplished with checksums and sequence numbers embedded into every packet's header. <br> <br>
+
+In order to start a TCP connection, both ends must perform what's commonly referred to as the TCP 3-way handshake using bits set in certain places, called flags. <br>
+This handshake from a client to a server consists of 3 packets containing certain flags set in the packet in this order:
+1. SYN (to server)
+2. SYN ACK (to client)
+3. ACK (to server then alternating)
+
+After this process has been performed, the computers simply continue to communicate with ACK messages containing various information inside of them and may set other special flags covered elsewhere in the wiki. <br> <br> 
+
+Ending a TCP connection is done through the use of the FIN flag and a very similar process as was just shown above:
+1. FIN (to server)
+2. ACK FIN (to client)
+3. ACK (to server, connection is now closed)
+
+_Closing_ can be performed at any time by _either side,_ but _opening must be done by the client_. <br> <br>
+
+If a TCP connection drops a packet, a rebroadcast request is sent to the host which the packet should have originated from asking the host to send, starting from the dropped packet, in sequence again. <br>
+If a TCP connection closes suddenly and/or a server being connected to is talked with out of sequence, the server will respond with an RST (reset) flag set in a packet, telling the client to restart the conversation over again with the TCP 3-way handshake. 
+
+### UDP Operation
+The advantage that UDP provides over TCP is speed. A UDP packet is much smaller and faster to process and transmit, but may not make it intact or in order if at all. <br> <br>
+
+The only things carried by a UDP packet are the source port, destination port, data, and (optionally in IPv4) a checksum. <br>
+There is no connection established in UDP communication, data is simply sent from client to server and visa-versa on a certain port and is hopefully processed.  
+
+## Common Firewall Types and Operation
+There are two types of firewalls, Stateful and Stateless. <br>
+Some key differences between them is speed, resource usage, and ability to fine-tune rules.  
+### Stateful
+Stateful firewalls provide the following key things:
+1. Constant analysis of all connections in a network
+1. Contextual packet filtering based on connection status
+1. Data contained within a connection
+
+A stateful firewall keeps a log of all current connections on a network, what **state** those connections are in, and sometimes what kind of data is being transmitted. The biggest downside to stateful firewalls are that they're slower, are dramatically more resource intensive, and oftentimes have to be separate, dedicated systems to operate quickly without impacting users. Another upshot to stateful firewalls is that they detect when TCP packets are sent out of sequence, and can stop some specific kinds of attacks as mentioned elsewhere on the wiki. <br> <br>
+
+Common examples of stateful firewalls are:
+1. pfSense
+1. Sophos XG
+1. Windows Defender Firewall
+
+### Stateless 
+Stateless firewalls provide the following:
+1. Speedy firewall rulings 
+1. Resource efficient firewall actions 
+1. Low impact to latency behind the firewall
+
+They key benefits of using stateless firewalls are that they take very little resources to run, are comparatively very fast when enforcing their rules, and simple to make rules for. Even a system as small as a raspberry pi can handle running a stateless firewall without seeing a dramatic performance impact. However, they are sometimes vulnerable to some very specific TCP-based workarounds that may allow scans around a firewall. <br> <br>
+
+Common examples of stateless firewalls are:
+1. UFW / iptables
+1. Cisco Meraki

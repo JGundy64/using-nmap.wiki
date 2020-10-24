@@ -16,4 +16,7 @@ This script helps nmap find hosts that will only respond to broadcast messages. 
 ## All Except ___ (-script "not ___")
 This syntax combination will load all scripts except a specific script or list of scripts.
 ## Script A and Script B (-script "A and B" [or] -script A,B)
-This syntax combination will load multiple scripts and only the scripts listed. 
+This syntax combination will load multiple scripts and only the scripts listed. <br> <br>
+
+There are many more scripts and use cases, but some are incredibly specific and not as commonly useful as the ones listed above. However, you can find all scripts at the source.
+### [Source](https://nmap.org/book/nse-usage.html#nse-categories)

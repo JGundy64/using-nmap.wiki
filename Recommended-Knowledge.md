@@ -7,7 +7,7 @@ This is a section dedicated to explaining network fundamentals and acronyms used
 1. [Port States](https://github.com/JGundy64/using-nmap/wiki/Recommended-Knowledge#port-states-supported-by-nmap)
 
 ## CIDR Notation
-CIDR stands for Classless Inter-Domain Routing and was introduced by the [IETF](https://www.ietf.org/) in 1993 ([Original RFC](https://tools.ietf.org/html/rfc1518)) to replace classful networking on the internet. All modern IP addresses consist of two things: the host address (the address of the computer or endpoint) and the network address (or subnet). These two items tell a router or switch where a packet of information needs to go on a network or two another network. <br> <br>
+CIDR stands for Classless Inter-Domain Routing and was introduced by the [IETF](https://www.ietf.org/) in 1993 ([Original RFC](https://tools.ietf.org/html/rfc1518)) to replace classful networking on the internet. All modern IP addresses consist of two things: the host address (the address of the computer or endpoint) and the network address (or subnet). These two items tell a router or a switch where a packet of information needs to go within a network, or if it needs to be moved to a different network. <br> <br>
 
 CIDR notation is designed to make host and network addressing easier write down. For our purposes, a network address is what tells a router or computer what network a given host is on and the host IP is the address of the computer on the network you're attempting to communicate to. <br> <br>
 

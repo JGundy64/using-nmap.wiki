@@ -124,7 +124,7 @@ Stateless firewalls provide the following:
 1. Resource efficient firewall actions 
 1. Low impact to latency behind the firewall
 
-They key benefits of using stateless firewalls are that they take very little resources to run, are comparatively very fast when enforcing their rules, and simple to make rules for. Even a system as small as a raspberry pi can handle running a stateless firewall without seeing a dramatic performance impact. However, they are sometimes vulnerable to some very specific TCP-based workarounds that may allow scans around a firewall. <br> <br>
+The key benefits of using stateless firewalls are that they take very little resources to run, are comparatively very fast when enforcing their rules, and simple to make rules for. Even a system as small as a raspberry pi can handle running a stateless firewall without seeing a dramatic performance impact. However, they are sometimes vulnerable to some very specific TCP-based workarounds that may allow scans around a firewall. <br> <br>
 
 Common examples of stateless firewalls are:
 1. UFW / iptables

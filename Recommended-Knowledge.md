@@ -107,7 +107,7 @@ If a TCP connection drops a packet, a rebroadcast request is sent to the host wh
 If a TCP connection closes suddenly and/or a server being connected to is talked with out of sequence, the server will respond with an RST (reset) flag set in a packet, telling the client to restart the conversation over again with the TCP 3-way handshake. 
 
 ### UDP Operation
-The advantage that UDP provides over TCP is speed. A UDP packet is much smaller and faster to process and transmit, but may not make it intact or in order if at all. <br> <br>
+The advantage that UDP provides over TCP is speed. A UDP packet is much smaller and faster to process and transmit, but may not make it intact or in order, if at all. <br> <br>
 
 The only things carried by a UDP packet are the source port, destination port, data, and (optionally in IPv4) a checksum. <br>
 There is no connection established in UDP communication, data is simply sent from client to server and visa-versa on a certain port and is hopefully processed.  

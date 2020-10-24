@@ -7,4 +7,6 @@ In order to use an ARP request scan, use the -sL option or no option as -sL is t
 In order to ping all hosts and not use an ARP request, use to -sn option. This option _does not_ scan an online host's ports and can be blocked by certain firewall rules. This is a very fast scan as it does not perform port scanning afterwards, but may not see every single system. Many IDS/IPS systems will detect this instantly if not whitelisted and will raise an alarm instantly if not outright banning of the scanning system. However, some networks have heartbeat detection on hosts in the form of pings, so ping scanning may actually be more stealthy than ARP scanning. 
 
 ### Port Analysis _Only_ (-Pn)
-In order to skip the host discovery step completely and assume all hosts supplied are online, you must use the -Pn flag. This flag is useful if the previous two methods are blocked or getting your system banned, but you know a host is online at a certain address and has at least some service running. 
+In order to skip the host discovery step completely and assume all hosts supplied are online, you must use the -Pn flag. This flag is useful if the previous two methods are blocked or getting your system banned, but you know a host is online at a certain address and has at least some service running.
+
+#### [Source](https://nmap.org/book/man-host-discovery.html) 

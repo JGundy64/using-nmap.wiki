@@ -1,1 +1,1 @@
-[Return to Wiki Home](https://github.com/JGundy64/using-nmap/wiki)
+[Return to Wiki Home](https://github.com/JGundy64/using-nmap/wiki#table-of-contents)

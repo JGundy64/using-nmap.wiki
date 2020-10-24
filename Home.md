@@ -24,8 +24,8 @@ I take no responsibility for the actions of others who may have used this guide.
 1. [Nmap Syntax Basics](https://github.com/JGundy64/using-nmap/wiki/Nmap-Syntax-Basics)
 1. [Host Discovery](https://github.com/JGundy64/using-nmap/wiki/Host-Discovery)
 1. [Protocol Based Options](https://github.com/JGundy64/using-nmap/wiki/Protocol-Based-Options)
-    1. TCP Options
-    1. UDP Options
+    1. [TCP Options](https://github.com/JGundy64/using-nmap/wiki/Protocol-Based-Options#tcp-packet-options)
+    1. [UDP Options](https://github.com/JGundy64/using-nmap/wiki/Protocol-Based-Options#udp-packet-options)
 1. Port Specification and Scan Order
 1. Nmap Scripting Engine
 1. OS Detection

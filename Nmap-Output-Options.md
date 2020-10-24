@@ -1,7 +1,7 @@
 Nmap only has 3 (serious) output methods. I **strongly** recommend that, when performing a scan, you _always_ output your results to a file just in case something strange happens. 
 
 ## Normal (-oN [ filename ])
-The "Normal" output is the same exact output and formatting that is displayed in the terminal window that nmap was ran inside of. This option outputs a raw text file. 
+The "Normal" output is the same exact output and formatting that is displayed in the terminal window that nmap was run inside of. This option outputs a raw text file. 
 ## XML (-oX [ filename ])
 The XML output format creates an xml file that holds the same information as a normal file, just formatted as an XML sheet to be viewed in a compatible program at a later date. 
 ## Grepable (-oG [ filename ])

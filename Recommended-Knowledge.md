@@ -114,14 +114,14 @@ There is no connection established in UDP communication, data is simply sent fro
 
 ## Common Firewall Types and Operation
 There are two types of firewalls, Stateful and Stateless. <br>
-Some key differences between them is speed, resource usage, and ability to fine-tune rules.  
+Some key differences between them are speed, resource usage, and ability to fine-tune rules.  
 ### Stateful
 Stateful firewalls provide the following key things:
 1. Constant analysis of all connections in a network
 1. Contextual packet filtering based on connection status
 1. Data contained within a connection
 
-A stateful firewall keeps a log of all current connections on a network, what **state** those connections are in, and sometimes what kind of data is being transmitted. The biggest downside to stateful firewalls are that they're slower, are dramatically more resource intensive, and oftentimes have to be separate, dedicated systems to operate quickly without impacting users. Another upshot to stateful firewalls is that they detect when TCP packets are sent out of sequence, and can stop some specific kinds of attacks as mentioned elsewhere on the wiki. <br> <br>
+A stateful firewall keeps a log of all current connections on a network.  This can include what _state_ those connections are in and what kind of data is being transmitted. The biggest downside to stateful firewalls are that they're slower, are dramatically more resource intensive, and oftentimes have to be separate, dedicated systems to operate quickly without impacting users. Another upshot to stateful firewalls is that they detect when TCP packets are sent out of sequence, and can stop some specific kinds of attacks as mentioned elsewhere on the wiki. <br> <br>
 
 Common examples of stateful firewalls are:
 1. pfSense

@@ -4,7 +4,7 @@ Nmap comes with a powerful scripting engine built into it which has some very us
 The service scanning script probes version and service information on the remote system. This script does not enumerate vulnerabilities on a system, but enhances what information will be gathered by the scanner. This is oftentimes noticed by IDS/IPS systems and will generate an alert, but not always a ban. 
 # Scripts 
 ## Default (-sC)
-The default set of scripts are described as "generally useful scrips" that are supposed to be non-intrusive, speedy, reliable and not incredibly verbose. This set of scripts is often a starting point for figuring out what services are on a host or a network, and is incredibly useful with very little user interaction or tuning needed. 
+The default set of scripts are described as "generally useful scripts" that are supposed to be non-intrusive, speedy, reliable and not incredibly verbose. This set of scripts is often a starting point for figuring out what services are on a host or a network, and is incredibly useful with very little user interaction or tuning needed. 
 ## Vulnerabilities (--script vuln)
 The vulnerability detection scripts are a set of scripts that attempt to find and enumerate vulnerabilities on a system or network. These scripts are almost always picked up as a scan by IDS systems and sometimes will trigger an automated ban, but are incredibly useful in determining if a host is vulnerable and what exactly it is vulnerable to. This script can be almost too verbose at times, and comes with a lot of information and thus takes a comparatively long time to complete. 
 ## Safe (--script safe)

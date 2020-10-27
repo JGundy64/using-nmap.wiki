@@ -1,3 +1,4 @@
+#### [Previous Page](https://github.com/JGundy64/using-nmap/wiki/Protocol-Based-Options)
 Nmap allows you to not only specify what ports to scan, but also the order that they are scanned in. <br>
 By default, nmap will scan the top 1000 most commonly used ports and in a random order. This is oftentimes the best balance between complete scanning and time investment, as well as the randomization helping to avoid IDS/IPS systems by default. 
 

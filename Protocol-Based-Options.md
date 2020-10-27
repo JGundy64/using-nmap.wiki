@@ -1,3 +1,4 @@
+#### [Previous Page](https://github.com/JGundy64/using-nmap/wiki/Host-Discovery)
 Through nmap, you can use certain options to manipulate the flags set in a TCP packet or sending **only** UDP datagrams. These various options can be used to receive different responses depending on the system, service, or firewall type in place as explained below.
 ## TCP Packet Options
 ### NULL Packets (-sN)

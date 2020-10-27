@@ -1,3 +1,4 @@
+#### [Previous Page](https://github.com/JGundy64/using-nmap/wiki/Nmap-Syntax-Basics)
 Nmap uses 3 main methods of discovering if a host is online. The default way is by sending out an ARP request to all addresses, in a random order, within a range supplied, or at a single host IP address. Another way is to simply use ICMP Echo requests (aka ping) against the target system or network and see who replies. Alternatively, you can tell nmap to treat a host as online and do your own port analysis by seeing what ports are open at a given IP. 
 
 ### ARP Scanning (-sL or no options)

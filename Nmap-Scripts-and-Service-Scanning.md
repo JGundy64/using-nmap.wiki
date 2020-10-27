@@ -20,3 +20,4 @@ This syntax combination will load multiple scripts and only the scripts listed. 
 
 There are many more scripts and use cases, but some are incredibly specific and not as commonly useful as the ones listed above. However, you can find all scripts at the source.
 ### [Source](https://nmap.org/book/nse-usage.html#nse-categories)
+### [Next Page](https://github.com/JGundy64/using-nmap/wiki/OS-Detection)

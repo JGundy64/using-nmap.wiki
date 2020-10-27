@@ -144,20 +144,22 @@ Common examples of stateless firewalls are:
 ## Port States Supported by Nmap
 According to the nmap website, nmap supports 6 different port states. <br>
 The states nmap recognizes are: 
-1. Open
-    1. An application is actively accepting TCP connections, UDP datagrams, or some other form of connection on the port. Every open port can be considered an avenue of attack. 
-1. Closed
-    1. An accessible port, but no application is listening on it for connections. Closed ports can still a valuable source of information in determining if a host is online. 
-3. Filtered
-    1. Filtered ports are ports that nmap can not determine is open or closed. This happens for two main reasons: the nmap probe does not reach the port or is not replied to in any way. This is also sometimes referred to as a packet being "dropped."
-4. Unfiltered
-    1.  This port state is specific to ACK scans and means that a port is accessible. Scanning these ports with other scan types can help to provide better information such as open, closed, or filtered. 
-5. Open|Filtered
-    > Nmap places ports in this state when it is unable to determine whether a port is open or filtered. This occurs for scan types in which open ports give no response. The lack of response could also mean that a packet filter dropped the probe or any response it elicited. So Nmap does not know for sure whether the port is open or being filtered. The UDP, IP protocol, FIN, NULL, and Xmas scans classify ports this way.
-    1. [source](https://nmap.org/book/man-port-scanning-basics.html)
-6. Closed|Filtered
-    > This state is used when Nmap is unable to determine whether a port is closed or filtered. It is only used for the IP ID idle scan.
-    1. [source](https://nmap.org/book/man-port-scanning-basics.html)
+### Open:
+An application is actively accepting TCP connections, UDP datagrams, or some other form of connection on the port. Every open port can be considered an avenue of attack. 
+### Closed:
+An accessible port, but no application is listening on it for connections. Closed ports can still a valuable source of information in determining if a host is online. 
+### Filtered:
+Filtered ports are ports that nmap can not determine is open or closed. This happens for two main reasons: the nmap probe does not reach the port or is not replied to in any way. This is also sometimes referred to as a packet being "dropped."
+### Unfiltered:
+This port state is specific to ACK scans and means that a port is accessible. Scanning these ports with other scan types can help to provide better information such as open, closed, or filtered. 
+### Open|Filtered:
+> Nmap places ports in this state when it is unable to determine whether a port is open or filtered. This occurs for scan types in which open ports give no response. The lack of response could also mean that a packet filter dropped the probe or any response it elicited. So Nmap does not know for sure whether the port is open or being filtered. The UDP, IP protocol, FIN, NULL, and Xmas scans classify ports this way.
+
+[source](https://nmap.org/book/man-port-scanning-basics.html)
+### Closed|Filtered:
+> This state is used when Nmap is unable to determine whether a port is closed or filtered. It is only used for the IP ID idle scan.
+
+[source](https://nmap.org/book/man-port-scanning-basics.html)
 
 This information is covered in more depth on the official nmap site. For more information, follow [this link.](https://nmap.org/book/man-port-scanning-basics.html) if you have doubts of what those terms mean. 
 

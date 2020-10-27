@@ -1,3 +1,4 @@
+[Previous Page](https://github.com/JGundy64/using-nmap/wiki/Nmap-Output-Options)
 Oftentimes, the methods that nmap uses to scan are blocked by a firewall in various places. This can be by a router's built-in firewall, the remote host's firewall, a dedicated firewall, and anything in between. For this reason, it may be necessary to perform some more invasive methods to evasion than discussed previously to get an accurate scan result. 
 
 ## Timing (-T [ 0-5 ] or --max-rate [ number ])

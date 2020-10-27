@@ -1,5 +1,5 @@
 #### [Previous Page](https://github.com/JGundy64/using-nmap/wiki/Port-Specification-and-Scan-Order)
-Nmap comes with a powerful scripting engine built into it which has some very useful scripts installed by default. I've listed some helpful scripts below in order of average execution time and severity when picked up by IDPS systems. <br> <br>
+Nmap comes with a powerful scripting engine built into it which has some very useful scripts installed by default. I've listed some commonly helpful scripts below in order of average execution time and severity when picked up by IDPS systems. <br> <br>
 
 ## Default (-sC)
 The default set of scripts are described as "generally useful scripts" that are supposed to be non-intrusive, speedy, reliable and not incredibly verbose. This set of scripts is often a starting point for figuring out what services are on a host or a network, and is incredibly useful with very little user interaction or tuning needed. 

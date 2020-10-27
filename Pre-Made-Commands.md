@@ -1,3 +1,4 @@
+#### [Previous Page](https://github.com/JGundy64/using-nmap/wiki/Firewall-Evasion)
 This is by no means an exhaustive list of every single potentially useful command and option combination nmap has, but here are a few generic scans that I have found incredibly useful during Cyber Defense Competition specifically. Remember to use CIDR notation when inputting network addresses! <br> <br>
 
 ## nmap -sL -oN hosts [ network address ]

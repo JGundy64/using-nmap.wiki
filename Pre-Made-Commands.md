@@ -12,4 +12,4 @@ This command is a faster way to scan a host's services and gain as much informat
 ## nmap -Pn --script vuln -O -oN vulns [ host ] 
 This set of options is used in vulnerability enumeration. This scan assumes the remote host is online, will list out all vulnerabilities and services found on a host, the OS information for easier identification later, and copies all terminal output to a text file called "vulns" in the directory from which you ran nmap from. 
 
-#### You've reached the end of the wiki, if you didn't see a topic related to nmap that you'd like to see, _please_ [submit an issue through GitHub](https://github.com/JGundy64/using-nmap/blob/main/CONTRIBUTING.md). 
+#### You've reached the end of the wiki, if you didn't see a topic related to nmap that you'd like to see, _please_ [submit an issue through GitHub](https://github.com/JGundy64/using-nmap/blob/main/CONTRIBUTING.md) or message me on Discord. 

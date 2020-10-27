@@ -1,3 +1,4 @@
+#### [Previous Page](https://github.com/JGundy64/using-nmap/wiki/OS-Detection)
 Nmap only has 3 (serious) output methods. I **strongly** recommend that, when performing a scan, you _always_ output your results to a file just in case something strange happens. 
 
 ## Normal (-oN [ filename ])

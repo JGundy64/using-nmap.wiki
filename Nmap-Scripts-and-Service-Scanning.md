@@ -25,7 +25,7 @@ This syntax combination will load all scripts except a specific script or list o
 ## Script A and Script B (-script "A and B" [or] -script A,B)
 This syntax combination will load multiple scripts and only the scripts listed. <br> <br>
 
-There are many more scripts and use cases, but do note that some scripts get incredibly specific and may not be as commonly useful. However, you can find all pre-installed scripts in the nmap data directory (dependent on your installation). Common locations are ```%appdata%\nmap``` on Windows and ```/usr/share/nmap``` on Linux with a file extension of ```.nse```. 
+There are many more scripts and use cases, but do note that some scripts get incredibly specific and may not be as commonly useful. However, you can find all pre-installed scripts in the nmap data directory (dependent on your installation). Common locations are ```%appdata%\nmap``` on Windows and ```/usr/share/nmap``` on Linux with file extensions of ```.nse```. 
 
 ### [Source](https://nmap.org/book/nse-usage.html#nse-categories)
 
